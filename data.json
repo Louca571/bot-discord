@@ -1,0 +1,40 @@
+{
+  "armes": [
+    {
+      "nom": "batte",
+      "id": "cb45ce79-5f46-41e9-9a37-62e589771027"
+    },
+    {
+      "nom": "batte",
+      "id": "ce488c79-8005-4821-829c-756da9beb61c"
+    },
+    {
+      "nom": "batte",
+      "id": "7c4aa815-805a-45c1-b798-6b9292217f9e"
+    },
+    {
+      "nom": "club de golf",
+      "id": "9f8c0e42-ec4f-4cf9-adfe-3605288d72b1"
+    },
+    {
+      "nom": "machette",
+      "id": "200e35ad-c63c-4fcd-9d09-15352f95b813"
+    },
+    {
+      "nom": "batte",
+      "id": "4b19d17a-64ea-476e-bfd4-77d679737dca"
+    },
+    {
+      "nom": "cran d'arret",
+      "id": "9b4100ca-5db9-42ca-88f6-734dc5dcd969"
+    },
+    {
+      "nom": "batte",
+      "id": "05dd6f52-9378-4abe-a8c0-7b1b4ff00920"
+    },
+    {
+      "nom": "club de golf",
+      "id": "7183f312-b089-4e9a-829e-64357f6be168"
+    }
+  ]
+}
